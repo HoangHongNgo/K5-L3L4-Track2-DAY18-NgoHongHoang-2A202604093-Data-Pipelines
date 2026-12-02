@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-03T01:38:29.661221+07:00",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pytest": "8.4.2",
+  "template_sha256": "1da48ac212fc7c2491fd8261cf51df7155713251dfe446e6ee8883f442c6d335",
+  "commands": [
+    [
+      "D:\\VinAI\\DataPipeline\\K5-L3L4-Track2-DAY18-NgoHongHoang-2A202604093-Data-Pipelines\\.venv\\Scripts\\python.exe",
+      "lab/tools/check_frozen.py"
+    ],
+    [
+      "D:\\VinAI\\DataPipeline\\K5-L3L4-Track2-DAY18-NgoHongHoang-2A202604093-Data-Pipelines\\.venv\\Scripts\\python.exe",
+      "lab/src/template.py"
+    ],
+    [
+      "D:\\VinAI\\DataPipeline\\K5-L3L4-Track2-DAY18-NgoHongHoang-2A202604093-Data-Pipelines\\.venv\\Scripts\\python.exe",
+      "lab/tools/test_lab.py",
+      "lab/tests/autograder",
+      "-q"
+    ],
+    [
+      "D:\\VinAI\\DataPipeline\\K5-L3L4-Track2-DAY18-NgoHongHoang-2A202604093-Data-Pipelines\\.venv\\Scripts\\python.exe",
+      "lab/tools/test_lab.py",
+      "lab/tests/test_edge_cases.py",
+      "lab/tests/test_frozen.py",
+      "-q"
+    ],
+    [
+      "D:\\VinAI\\DataPipeline\\K5-L3L4-Track2-DAY18-NgoHongHoang-2A202604093-Data-Pipelines\\.venv\\Scripts\\python.exe",
+      "lab/tools/test_lab.py",
+      "lab/tests",
+      "-q"
+    ]
+  ],
+  "exit_codes": {
+    "frozen.txt": 0,
+    "smoke-run.txt": 0,
+    "pytest-core.txt": 0,
+    "pytest-edge.txt": 0,
+    "pytest-all.txt": 0
+  }
+}
